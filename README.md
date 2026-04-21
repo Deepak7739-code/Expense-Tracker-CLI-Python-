@@ -74,14 +74,14 @@ python task2.py
 
 ## 👨‍💻 Author
 
-Ashutosh anand
+Deepak kumar
 
 ---
 
 ## 📬 Contact
 
-* GitHub: https://github.com/Aaashutoshanand
-* Email: [hshevsyhe@gmail.com](mailto:hshevsyhe@gmail.com)
+* GitHub: https://github.com/Deepak7739-code
+* Email: kdeepak4032@gmail.com
 
 ---
 
